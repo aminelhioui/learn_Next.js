@@ -1,0 +1,16 @@
+.container{padding-top:1rem}
+/* Global and Home page styles: used by the home, about and contact pages */
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center;background:white;padding:2rem;border-radius:8px;box-shadow:0 2px 8px rgba(2,6,23,0.04)}
+.avatar{border-radius:9999px}
+.projects{margin-top:1.5rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem;margin-top:1rem}
+.form{display:grid;gap:.5rem;max-width:600px;margin-top:1rem}
+
+/* About page styles */
+.aboutGrid{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;align-items:start;margin-top:1rem}
+.aboutImage{overflow:hidden;border-radius:8px}
+.aboutText{text-align:justify;text-justify:inter-word;line-height:1.7;color:#0f172a}
+
+@media (max-width:880px){
+  .aboutGrid{grid-template-columns:1fr;}
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "p1",
+    "title": "Application Todo Next.js",
+    "description": "Une application Todo simple construite avec Next.js et styles modulaires.",
+    "image": "https://images.unsplash.com/photo-1587620962725-abab7fe55159?w=1200&q=80",
+    "url": "https://example.com/todo"
+  },
+  {
+    "id": "p2",
+    "title": "Site vitrine pour startup",
+    "description": "Landing page responsive construite avec Next.js et animations légères.",
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200&q=80",
+    "url": "https://example.com/startup"
+  },
+  {
+    "id": "p3",
+    "title": "Dashboard analytique",
+    "description": "Interface de tableau de bord avec graphiques et intégration API.",
+    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&q=80",
+    "url": "https://example.com/dashboard"
+  }
+]

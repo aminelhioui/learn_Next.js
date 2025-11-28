@@ -1,0 +1,7 @@
+.container{padding-top:1rem}
+/* Projects grid styles: used by pages/projects.js and components/ProjectCard.js */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem}
+.card{background:white;padding:1rem;border-radius:8px;box-shadow:0 1px 4px rgba(2,6,23,0.04)}
+.thumb{overflow:hidden;border-radius:6px;position:relative;aspect-ratio:16/9;background:#f3f4f6}
+.thumb img{object-fit:cover}
+.card h3{margin:0.5rem 0}

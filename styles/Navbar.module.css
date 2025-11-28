@@ -1,0 +1,7 @@
+/* Navbar styles: used by `components/Navbar.js` */
+.nav{display:flex;align-items:center;justify-content:space-between;padding:1rem 2rem;background:white;box-shadow:0 1px 4px rgba(2,6,23,0.06)}
+.brand a{font-weight:700;color:#111}
+.brandLink{display:flex;align-items:center;gap:.6rem;text-decoration:none;color:inherit}
+.brandText{font-weight:700}
+.links{list-style:none;display:flex;gap:1rem;margin:0;padding:0}
+.links a{color:#334155}
